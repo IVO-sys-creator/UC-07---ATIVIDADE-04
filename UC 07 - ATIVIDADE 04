@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 1 - Introdução ao JavaScript</title>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        padding: 40px;
+        background-color: #f4f4f4;
+    }
+
+    .card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    max-width: 600px;
+    }
+
+    button {
+    padding: 10px 15px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    }
+
+    button:hover {
+    background-color: #0056b3;
+    }
+
+    .resultado {
+    margin-top: 20px;
+    font-weight: bold;
+    }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Introdução ao JavaScript</h1>
+    <p>Abra o console do navegador (F12) para ver os logs.</p>
+
+    <button onclick="executarScript">Executar Script</button>
+    <div class="resultado" id="resultado"></div>
+
+</div>
+    
+<script>
+function executarScript(){
+
+//==========================
+//VÁRIAVEIS
+//==========================
+
+let nome = "Hudson";
+let idade = 30;
+const curso = "Desenvolvimento Web"
+
+//==========================
+//TIPOS PRIMITIVOS
+//==========================
+
+let ativo = true;
+let saldo = 1500.75;
+let valorNulo = null;
+let indefinido;
+
+console.log("Tipo de nome:", typeof nome);
+console.log("Tipo de idade:", typeof idade);
+console.lot("Tipo de ativo:", typeof ativo);
+console.lot("Tipo de saldo:", typeof saldo);
+console.lot("Tipo de valorNulo:", typeof valorNulo);
+console.lot("Tipo de indefinido:", typeof indefinido);
+
+//======================
+//OPERAÇÕES MATEMÁTICAS
+//======================
+
+let numero1 = 10;
+let numero2 = 5;
+
+let soma = numero1 + numero2;
+let subratracao = numero1 - numero2;
+let multiplicacao = numero1 * numero2;
+let divisao = numero1 / numero2;
+
+console.log("Soma:", soma);
+console.log("Subtracao", subratracao);
+console.log("Multiplicacao", multiplicacao);
+console.log("Divisao", divisao);
+
+//========================
+//CONCATENAÇÃO
+//========================
+
+let mensagem = "Olá" + nome + ", você tem" + idade + " anos e está matrículado no curso de" + CURSO + ".";
+
+console.log(mensagem);
+
+//========================
+//EXIBIR NA TELA
+//========================
+
+document.getElementById("resultado").innerHTML = '${mensagem} <br> <br>
+Resultado da soma: ${soma} <br>
+Resultado da multiplicação: ${multiplicacao}';
+
+}
+</script>
+</body>
+</html>
